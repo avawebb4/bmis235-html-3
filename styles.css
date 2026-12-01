@@ -116,8 +116,8 @@ footer {
 
 /* BANNER */
 .blk-banner {
-    background-color: #2b5d8c;   /* change to your brand color */
-    color: white;
+    background-color: #e5989b;   /* change to your brand color */
+    color: #515559;
     text-align: center;
     padding: 60px 20px;
     border-radius: 12px;
@@ -129,7 +129,7 @@ footer {
 .blk-button {
     display: inline-block;
     background-color:white;
-    color: #515559;              /* same brand color */
+    color: #f7e9de;              /* same brand color */
     padding: 12px 24px;
     border-radius: 8px;
     font-weight: bold;
